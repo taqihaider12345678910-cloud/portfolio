@@ -1,0 +1,619 @@
+ body {
+    background-color: black;
+    overflow-x: hidden;
+ }
+
+ * {
+    padding: 0;
+    margin: 0px;
+ }
+
+ .main {
+    background-image: url(assets/img/bgimg.png);
+    height: 95vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100vw;
+
+ }
+
+ .box {
+    height: 80vh;
+    width: 100vw;
+    filter: opacity(0.7);
+    background-color: black;
+    position: absolute;
+    top: 0;
+
+ }
+
+ nav {
+    position: relative;
+    color: white;
+    display: flex;
+    max-width: 70vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+ }
+
+ .logo {
+    /* background-color: red; */
+    width: 204px;
+    position: relative;
+    z-index: 10;
+    height: 150px;
+    border-radius: 16px;
+    padding: 5px;
+ }
+
+ .btn1 {
+    position: relative;
+    z-index: 10;
+    background-color: rgb(229, 9, 20);
+    color: white;
+    padding: 0.5rem 0.7rem;
+    border-radius: 0.25rem;
+    border: 0px solid black;
+    font-weight: bold;
+    font-size: 0.875rem;
+ }
+
+ .hero {
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    position: relative;
+
+ }
+
+ .sp1 {
+    font-weight: 800;
+    font-size: 3.5rem;
+    padding: 20px;
+    text-align: center;
+    width: 600px;
+    margin-top: 71px;
+ }
+
+ .sp2 {
+    font-size: 1.3rem;
+    font-weight: 650;
+    margin-bottom: 32px;
+ }
+
+ .sp3 {
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 15px;
+ }
+
+ #inp {
+    width: 350px;
+    padding: 18px 6px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.342);
+    border: 1px solid gray;
+    border-radius: 3px;
+    margin-bottom: 6px;
+
+ }
+
+ .inpu {
+    display: flex;
+    gap: 10px;
+
+ }
+
+ input::placeholder {
+    color: white;
+    opacity: 0.7;
+    font-size: 16px;
+    padding-left: 4px;
+ }
+
+ .btn2 {
+    padding: 2px 26px;
+    border-radius: 0.25rem;
+    border: 1px solid rgba(0, 0, 0, 0);
+    background: rgb(229, 9, 20);
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-size: 24px;
+    height: 52px;
+    text-align: center;
+ }
+
+ .line {
+    background-color: rgba(255, 0, 0, 0.61);
+    width: 100vw;
+    height: 5px;
+    box-shadow: 0px 7px 20px 9px rgba(85, 53, 229, 0.635);
+ }
+
+ .trend {
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: rgba(255, 255, 255, 0.874);
+    font-size: 26px;
+    font-weight: 650;
+    position: absolute;
+    z-index: 11;
+ }
+
+ .tree {
+    display: flex;
+    margin-top: 40px;
+    margin-left: 130px;
+    align-items: center;
+    justify-content: left;
+ }
+
+ .parent {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-direction: row;
+    overflow-x: auto;
+    white-space: nowrap;
+    width: 70vw;
+    margin: auto;
+    padding-top: 45px;
+    list-style: none;
+ }
+
+ .item1 {
+    background-image: url(assets/img/satayaes.webp);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-position: bottom;
+ }
+
+ .item2 {
+    background-image: url(assets/img/MV5BNTk2ODUyM2ItZTJkOS00NjMwLTkwZTAtZDQ0ZmVhODc4MjM4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item3 {
+    background-image: url(assets/img/once\ upon\ a\ time.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item4 {
+    background-image: url(assets/img/tehran.webp);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item5 {
+    background-image: url(assets/img/ghareeb.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item6 {
+    background-image: url(assets/img/sakhat\ iran.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item7 {
+    background-image: url(assets/img/bodyguard.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item8 {
+    background-image: url(assets/img/baap.webp);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item9 {
+    background-image: url(assets/img/MV5BMTM4ZTU3MGEtYmEwYS00NDAwLTk5MzItYjA5N2QxZDA0ZTIaghazadehXkEyXkFqcGc@._V1_.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item10 {
+    background-image: url(assets/img/eghma.jpg);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    border-radius: 5px;
+ }
+
+ .item {
+    flex: 0 0 auto;
+    transition: all 0.2s ease-in 0s;
+    position: relative;
+ }
+
+ .tr:hover {
+    transform: scale(1.05);
+ }
+
+ .text {
+    color: rgb(8, 0, 0);
+    font-size: 90px;
+    position: absolute;
+    bottom: 0;
+    -webkit-text-stroke: 2px rgb(248, 243, 243);
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-weight: 900;
+    margin-left: 10px;
+ }
+
+ .scroll::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+ }
+
+ .rea {
+    display: flex;
+    margin-top: 40px;
+    margin-left: 130px;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .reason {
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 26px;
+    font-weight: 650;
+ }
+
+ .parent2 {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+    flex-direction: row;
+    overflow-x: auto;
+    white-space: nowrap;
+    width: 75vw;
+    margin: auto;
+    padding-top: 15px;
+    list-style: none;
+ }
+
+ .more {
+    width: 270px;
+    height: 321px;
+ }
+
+ .more1 {
+    background-image: url(assets/img/1.jpg);
+    width: 270px;
+    height: 350px;
+    border-radius: 15px;
+    background-size: cover;
+ }
+
+ .more2 {
+    background-image: url(assets/img/2.jpg);
+    width: 270px;
+    height: 370px;
+    border-radius: 15px;
+    background-size: cover;
+ }
+
+ .more3 {
+    background-image: url(assets/img/3.jpg);
+    width: 270px;
+    height: 370px;
+    border-radius: 15px;
+    background-size: cover;
+ }
+
+ .more4 {
+    background-image: url(assets/img/4.jpg);
+    width: 270px;
+    height: 370px;
+    border-radius: 15px;
+    background-size: cover;
+ }
+
+ .faq {
+    display: flex;
+    margin-top: 40px;
+    margin-left: 130px;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .faq1 {
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 26px;
+    font-weight: 650;
+ }
+
+ .grid {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    margin-top: 10px;
+ }
+
+ .greed1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 60px;
+    background-color: gray;
+    column-gap: 10px;
+    margin: auto;
+ }
+
+ .left {
+    padding-right: 30px;
+ }
+
+
+
+ .greed2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 60px;
+    background-color: gray;
+    column-gap: 10px;
+    margin: auto;
+
+ }
+
+ .greed3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 60px;
+    background-color: gray;
+    column-gap: 10px;
+    margin: auto;
+ }
+
+ .greed4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 60px;
+    background-color: gray;
+    column-gap: 10px;
+    margin: auto;
+ }
+
+ .greed5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 60px;
+    background-color: gray;
+    column-gap: 10px;
+    margin: auto;
+ }
+
+ .greed6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 60px;
+    background-color: gray;
+    column-gap: 10px;
+    margin: auto;
+ }
+
+ .ta {
+    width: 75vw;
+    height: 95px;
+    background-color: #2d2d2d;
+    transition: all 0.3s ease-in;
+ }
+
+ .ta:hover {
+    background-color: #605f5f;
+ }
+
+ .taqi {
+    color: white;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-size: 26px;
+    font-weight: 450;
+    padding: 26px;
+
+ }
+
+ @media only screen and (max-width:1400px) {
+    .more {
+       width: 240px;
+       background-position: center;
+       background-size: contain;
+       height: 350px;
+       margin: auto;
+    }
+
+    .main {
+       height: 60vh;
+    }
+ }
+
+ @media only screen and (max-width:1350px) {
+    .more {
+       width: 240px;
+       background-position: center;
+       background-size: contain;
+       height: 320px;
+       margin: auto;
+    }
+
+    .sp1 {
+       font-size: 2rem;
+       padding: 10px;
+       margin-top: 30px;
+    }
+
+    .sp2 {
+       font-size: 0.9rem;
+    }
+
+    .sp3 {
+       font-size: 0.7rem;
+    }
+ }
+
+ @media only screen and (max-width:1250px) {
+    .more {
+       width: 190px;
+       height: 280px;
+       background-size: contain;
+       background-repeat: no-repeat;
+       margin: auto;
+       background-repeat: repeat;
+    }
+ }
+
+ @media only screen and (max-width:1060px) {
+    .more {
+       width: 190px;
+       height: 250px;
+       background-size: cover;
+       background-repeat: no-repeat;
+       margin: auto;
+       background-repeat: repeat;
+    }
+ }
+
+ @media only screen and (max-width:930px) {
+    .more {
+       width: 220px;
+       background-position: center;
+       background-size: cover;
+       height: 220px;
+       margin: auto;
+    }
+ }
+
+ @media only screen and (max-width:830px) {
+    .more {
+       width: 220px;
+       background-position: center;
+       background-size: cover;
+       height: 220px;
+       margin: auto;
+    }
+
+    /* .parent2 {
+       height: 85vh;
+    }
+    .box{
+      height: 85vh;
+    } */
+
+ }
+
+ @media only screen and (max-width:790px) {
+    .more {
+       width: 150px;
+       background-position: center;
+       background-size: cover;
+       height: 170px;
+       margin: auto;
+    }
+ }
+@media only screen and (max-width:660px){
+  
+   .parent2{
+      flex-wrap: wrap;
+   }
+   .more{
+      height: 230px;
+   }
+   .sp1{
+      font-weight: 800;
+    font-size: 1.15rem;
+    padding: 20px;
+    text-align: center;
+    
+   }
+   .inpu{
+      flex-wrap: wrap;
+      justify-content: center;
+   }
+}
+@media only screen and (max-width:540px){
+   .faq1{
+      font-size:20px ;
+      text-align: center;
+      
+   }
+   .faq{
+      margin-left: 0;
+      text-align: center;
+   }
+   .reason{
+      font-size: 20px;
+      text-align: center;
+   }
+   .rea{
+      margin-left: 0;
+      text-align: center;
+   }
+}
+@media only screen and (max-width:440px){
+   .taqi{
+      font-size: 20px;
+      font-weight: 500;
+   }
+   
+}
